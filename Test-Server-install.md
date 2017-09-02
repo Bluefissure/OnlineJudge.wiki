@@ -8,7 +8,7 @@ If you are not user `root`, add `sudo` before following commands.
 
 Test on Linux 3.19.0-33-generic #38~14.04.1-Ubuntu
 
-## Download Source Code
+## Download Source Code & Config
 
 ```
 git clone https://github.com/Bluefissure/OnlineJudge.git
@@ -16,10 +16,10 @@ git clone https://github.com/lodevil/Lo-runner.git
 cd Lo-runner && sudo ./setup.py build && sudo ./setup.py install && cd ..
 ```
 
-Edit `OnlineJudge/OnlineJudge/settings.py` and set your own database user/password.
+Edit `/home/OnlineJudge/OnlineJudge/settings.py` and config your own database user/password.
 
-##Install Requirements
-After entering `OnlineJudge/`, run 
+## Install Requirements
+After entering `/home/OnlineJudge/`, run 
 
 `pip install -r requirements.txt`
 
