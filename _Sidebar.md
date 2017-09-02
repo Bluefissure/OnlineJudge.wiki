@@ -1,5 +1,5 @@
  - [Demo](http://acm.sdu.edu.cn/)
- - [Development](https://github.com/Bluefissure/OnlineJudge/wiki/Develop-Team)
+ - [Development Team](https://github.com/Bluefissure/OnlineJudge/wiki/Develop-Team)
  - [Installation](https://github.com/Bluefissure/OnlineJudge/wiki/Installation)
    - [Test Server](https://github.com/Bluefissure/OnlineJudge/wiki/Test-Server-install)
    - [Production Server](#)
