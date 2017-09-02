@@ -33,7 +33,7 @@ python manage.py migrate
 ```
 
 ## Start Message_queue
-run `./manage.py celeryd -l debug`
+Run `./manage.py celeryd -l debug`
 
 ## Start web_server
 Run `python manage.py runserver` and access via http://127.0.0.1:8000/
